@@ -1,0 +1,1 @@
+<hi> Exploring Machine Learning and AI functionality that can be implemented / intergrated into the application using services as part of Microsoft Azure platform </h1>
